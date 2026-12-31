@@ -1,7 +1,9 @@
-# NEXTflix
+# NEXTflix: games menu and launcher for the ZX Spectrum Next
 
 [![Download](https://img.shields.io/github/v/release/Saxabar/NEXTflix?label=download)](https://github.com/Saxabar/NEXTflix/releases/latest)
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-saxabar-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/saxabar)
+
+**Website: [saxabar.github.io/NEXTflix](https://saxabar.github.io/NEXTflix/)** (also on [itch.io](https://saxabar.itch.io/nextflix))
 
 A games menu for the ZX Spectrum Next: the list of your games on the left, a picture of the
 selected one on the right, joystick or keys to choose, fire to play. Games start as they do from

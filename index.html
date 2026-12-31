@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXTflix: free games menu and launcher for the ZX Spectrum Next</title>
+<meta name="description" content="NEXTflix is a free games launcher for the ZX Spectrum Next. Browse your games with preview pictures, choose with joystick or keys, and start .nex, .snx, .sna, .tap, BASIC and Z-machine games.">
+<link rel="canonical" href="https://saxabar.github.io/NEXTflix/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NEXTflix: games menu for the ZX Spectrum Next">
+<meta property="og:description" content="Your games in a list, a picture of each one, fire to play. Free, for NextZXOS.">
+<meta property="og:url" content="https://saxabar.github.io/NEXTflix/">
+<meta property="og:image" content="https://saxabar.github.io/NEXTflix/screens/list-bubble-bobble.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NEXTflix","description":"Free games menu and launcher for the ZX Spectrum Next.","applicationCategory":"UtilitiesApplication","operatingSystem":"NextZXOS, Windows","softwareVersion":"1.1","url":"https://saxabar.github.io/NEXTflix/","sameAs":["https://saxabar.itch.io/nextflix","https://github.com/Saxabar/NEXTflix"],"downloadUrl":"https://github.com/Saxabar/NEXTflix/releases/latest","image":"https://saxabar.github.io/NEXTflix/screens/list-bubble-bobble.png","author":{"@type":"Person","name":"Giuseppe Papa","url":"https://github.com/Saxabar"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+</script>
+<style>
+:root{color-scheme:dark;--ink:#f2f2f2;--dim:#b4b4b8;--line:#3a3a52;--blue:#0000b6}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:var(--ink);font:1.0625rem/1.6 system-ui,sans-serif}
+main,footer{max-width:66rem;margin:auto;padding:0 1.25rem}
+h1,h2,.btn,th,code{font-family:ui-monospace,Consolas,Menlo,monospace}
+h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.05;margin:0 0 1rem}
+h2{font-size:1.4rem;margin:0 0 1rem;padding-bottom:.5rem;border-bottom:2px solid var(--line)}
+p,li{max-width:42rem}
+a{color:#9db4ff}
+a:focus-visible{outline:3px solid #ffd800;outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center;padding:3.5rem 0}
+.lead{font-size:1.25rem;line-height:1.5}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:.8rem 1.3rem;text-decoration:none;margin:.5rem 1rem .5rem 0}
+.btn:hover{background:#2020e0}
+section{padding:0 0 3rem}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+figure{margin:0}
+.shots img{border:1px solid var(--line);image-rendering:pixelated}
+figcaption{color:var(--dim);font-size:.95rem;margin-top:.5rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:.55rem 1rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+footer{color:var(--dim);font-size:.95rem;padding-bottom:3rem}
+@media(max-width:44rem){.hero,.shots{grid-template-columns:1fr}.hero{padding:2rem 0;gap:2rem}}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+  <div>
+    <h1>NEXTflix</h1>
+    <p class="lead">A free games menu for the ZX Spectrum Next. Your games are in a list, with a picture of the selected one. Pick with the joystick or the keys and press fire to play.</p>
+    <a class="btn" href="https://github.com/Saxabar/NEXTflix/releases/latest">Download NEXTflix</a>
+    <a href="https://github.com/Saxabar/NEXTflix">Guide on GitHub</a>
+  </div>
+  <img src="screens/real-next.jpg" width="640" height="853" alt="NEXTflix games menu running on a real ZX Spectrum Next with a Philips CRT monitor">
+</div>
+
+<section>
+<h2>What it looks like</h2>
+<div class="shots">
+<figure><img src="screens/list-bubble-bobble.png" width="640" height="512" alt="NEXTflix game list with a preview picture of Bubble Bobble"><figcaption>The game list, with the picture of the selected game.</figcaption></figure>
+<figure><img src="screens/choose-file.png" width="640" height="512" alt="NEXTflix asking which .nex file of a game to start"><figcaption>When a game has more than one file, the menu asks which to start.</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>Games it starts</h2>
+<div class="scroll"><table>
+<tr><th scope="col">Type</th><th scope="col">Files</th><th scope="col">Started with</th></tr>
+<tr><td>ZX Spectrum Next programs</td><td><code>.nex</code></td><td><code>.nexload</code></td></tr>
+<tr><td>Snapshots</td><td><code>.snx</code>, <code>.sna</code></td><td><code>SPECTRUM</code> for .snx, the NextZXOS Snapshot Loader for .sna</td></tr>
+<tr><td>Tapes</td><td><code>.tap</code></td><td>The NextZXOS Tape Loader; your choice of 48K or 128K is remembered</td></tr>
+<tr><td>BASIC programs</td><td><code>.bas</code></td><td><code>LOAD</code></td></tr>
+<tr><td>Z-machine adventures</td><td><code>.z3</code> to <code>.z8</code></td><td>ZXZVM, from the standard SD card</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>Set it up</h2>
+<ol>
+<li>On the PC, put your games in a folder, with one subfolder per game.</li>
+<li>Put the SD card of the Next in the PC and run <strong>NEXTflix-Prepare</strong>. It copies the games, converts CSpect screenshots into preview pictures and writes the menu.</li>
+<li>On the Next, open the menu folder in the NextZXOS Browser and choose <code>NEXTFLIX.DOT</code>. It can also start at power on.</li>
+</ol>
+<p>On Mac or Linux you can <a href="https://github.com/Saxabar/NEXTflix#without-nextflix-prepare-mac-linux-by-hand">write the game list by hand</a>.</p>
+</section>
+
+<section>
+<h2>What you need</h2>
+<ul>
+<li>A ZX Spectrum Next with NextZXOS (tested with 2.08 and 2.09).</li>
+<li>Windows with .NET Framework 4 for NEXTflix-Prepare. Windows 10 and 11 already have it.</li>
+<li>A keyboard or a joystick: Kempston, Mega Drive, Sinclair or Cursor.</li>
+</ul>
+<p>NEXTflix keeps your favourites, opens on the last game you started and holds up to 400 games.</p>
+</section>
+</main>
+<footer>
+<p>NEXTflix is freeware by Giuseppe Papa, also <a href="https://saxabar.itch.io/nextflix">on itch.io</a>. See also <a href="https://github.com/Saxabar/CSpectLauncher">CSpect Launcher</a>, a game launcher for the CSpect emulator. <a href="https://github.com/Saxabar/NEXTflix/issues">Report a bug</a> or <a href="https://buymeacoffee.com/saxabar">buy me a coffee</a>.</p>
+<p>ZX Spectrum Next is a trademark of SpecNext Ltd. NEXTflix is not affiliated with it.</p>
+</footer>
+</body>
+</html>
